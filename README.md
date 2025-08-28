@@ -1,2 +1,3 @@
 # MYPractice1
-learning
+learning some skills
+
